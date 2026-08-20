@@ -1,0 +1,16 @@
+{
+  "name": "meridian-booking-service",
+  "version": "3.4.1",
+  "description": "Meridian Travel Group booking middleware — Travelport uAPI integration (demo fixture)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2",
+    "xml2js": "^0.6.2"
+  },
+  "license": "UNLICENSED"
+}
