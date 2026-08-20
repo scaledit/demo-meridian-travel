@@ -41,3 +41,13 @@ GDS fingerprinting, and migration planning are built to handle.
 npm install
 TRAVELPORT_USER=... TRAVELPORT_PASSWORD=... TRAVELPORT_ACCESS_GROUP=... npm start
 ```
+
+## Security note (intentional anti-patterns)
+
+This fixture deliberately exhibits the defects typical of legacy GDS integrations —
+including **string-interpolated XML request building (no escaping)** and **raw
+pricing-solution XML passthrough** from client to GDS. These are the migration
+liabilities AptForge's analysis surfaces and the generated Sabre/NDC clients
+eliminate (schema-validated builders, opaque server-side pricing handles).
+Do not copy these patterns into production code. This service is never pointed
+at live GDS credentials.
